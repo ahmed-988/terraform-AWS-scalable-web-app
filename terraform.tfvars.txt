@@ -1,0 +1,16 @@
+
+region = "us-east-1"
+
+vpc_cidr = "10.42.0.0/16"
+
+subnet_public_1  = "10.42.1.0/24"
+subnet_public_2  = "10.42.2.0/24"
+
+subnet_private_1 = "10.42.10.0/24"
+subnet_private_2 = "10.42.20.0/24"
+
+instance_type = "t3.micro"
+
+ami = "ami-0c02fb55956c7d316"
+
+key_name = "prod-app-key"
